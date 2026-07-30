@@ -18,9 +18,7 @@ The primary goal of this repository is to strengthen my understanding of algorit
 ## Platforms
 Problems are solved from various competitive programming platforms, including:
 - Codeforces
-- AtCoder
 - LeetCode
-- HackerRank
 - ICPC Contest Problems
 - Meta Hacker Cup
 
